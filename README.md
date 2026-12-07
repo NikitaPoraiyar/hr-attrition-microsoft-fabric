@@ -63,7 +63,7 @@ Transformations were built in **Dataflow Gen2** using Power Query:
 3. **Changed data types** for numeric and text columns
 4. **Inserted conditional columns:**
    - `Salary Band`: Under 3k, 3k to 6k, 6k to 10k, Above 10k
-   - `Age Group`: 18 to 25, 26 to 35, 36 to 45, 45 to 60
+   - `Age Group`: 18 to 25, 26 to 35, 36 to 45, and over 45 (labeled "45 to 60" in the report)
 5. **Set data destination** to the Lakehouse, writing the output to `dbo.hr_employees`
  
 ![Dataflow Gen2 in Power Query](images/dataflow.jpeg)
